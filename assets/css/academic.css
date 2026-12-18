@@ -1,0 +1,46 @@
+/* Academic portfolio: additive styles; no theme files replaced. */
+html:root {
+  --global-theme-color: #843B46;
+  --global-hover-color: #572730;
+  --global-text-color: #302B28;
+  --global-text-color-light: #514640;
+  --global-bg-color: #F3EDE2;
+  --global-divider-color: #CFC0B2;
+  --global-footer-bg-color: #E5DCD0;
+  --global-footer-text-color: #514640;
+  --global-footer-link-color: #843B46;
+  --academic-heading: #703D43;
+  --academic-muted: #514640;
+  --academic-rule: #CFC0B2;
+}
+html[data-theme="dark"], html.dark, html[data-bs-theme="dark"] {
+  --global-theme-color: #D8A6AD;
+  --global-hover-color: #F0C5CA;
+  --global-text-color: #E5DBCF;
+  --global-text-color-light: #BFB0A5;
+  --global-bg-color: #25211F;
+  --global-divider-color: #50413E;
+  --global-footer-bg-color: #352C29;
+  --global-footer-text-color: #BFB0A5;
+  --global-footer-link-color: #D8A6AD;
+  --academic-heading: #D6A0A5;
+  --academic-muted: #BFB0A5;
+  --academic-rule: #50413E;
+}
+body { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 16px; line-height: 1.65; font-weight: 400; }
+.post-title { font-size: clamp(1.85rem, 4vw, 2.5rem); line-height: 1.2; font-weight: 650; color: var(--academic-heading); letter-spacing: -0.025em; }
+.post-description { color: var(--academic-muted); line-height: 1.55; }
+article h2, .post h2 { font-size: 1.45rem; line-height: 1.3; font-weight: 650; color: var(--academic-heading); margin: 1.8rem 0 .75rem; padding-bottom: .35rem; border-bottom: 1px solid var(--academic-rule); }
+article h3, .post h3 { font-size: 1.12rem; line-height: 1.45; font-weight: 650; color: var(--academic-heading); margin: 1.25rem 0 .4rem; }
+article p, .post p { margin-bottom: .9rem; }
+article a, .post a { color: var(--global-theme-color); text-decoration: underline; text-decoration-thickness: .06em; text-underline-offset: .16em; }
+article a:hover, .post a:hover { color: var(--global-hover-color); }
+article hr, .post hr { border: 0; border-top: 1px solid var(--academic-rule); margin: 1.15rem 0; opacity: 1; }
+article li, .post li { margin-bottom: .3rem; }
+.profile .more-info { font-family: inherit; font-size: .88rem; line-height: 1.55; }
+.profile .more-info p { margin: .15rem 0; }
+.profile img { border-radius: 6px; box-shadow: none !important; }
+.navbar a, nav a { font-weight: 500; }
+:focus-visible { outline: 2px solid var(--global-theme-color); outline-offset: 3px; }
+@media (max-width: 600px) { body { font-size: 15.5px; } article h2, .post h2 { font-size: 1.3rem; } .profile .more-info { overflow-wrap: anywhere; } }
+@media print { nav, .navbar, #navbar, footer, #back-to-top { display: none !important; } body { padding: 0 !important; margin: 0 !important; background: white !important; color: black !important; } article h2, article h3, .post h2, .post h3 { break-after: avoid; } p { orphans: 3; widows: 3; } }

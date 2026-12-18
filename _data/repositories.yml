@@ -1,0 +1,10 @@
+github_users:
+  - sajjhossain
+
+repo_description_lines_max: 2
+
+github_repos:
+  - sajjhossain/DataAgent
+  - sajjhossain/Deep-Reinforcement-Learning
+  - sajjhossain/Skin-Lesion-Classification
+  - sajjhossain/PyJourney
